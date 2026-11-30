@@ -1,0 +1,15 @@
+[project]
+name = "dp1"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "dlib-bin>=20.0.1.post1",
+    "matplotlib",
+    "numpy>=2.5.4",
+    "opencv-python>=5.0.0.93",
+    "pillow>=13.0.0",
+]
+
+[[tool.uv.index]]
+url = "https://pypi.org/simple"
+default = true
